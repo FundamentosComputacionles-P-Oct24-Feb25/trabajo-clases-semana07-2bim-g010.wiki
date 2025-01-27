@@ -1,1 +1,1 @@
-Welcome to the trabajo-clases-semana07-2bim-g010 wiki!
+![image](https://github.com/user-attachments/assets/7d5743c6-89c3-4445-afdb-57e1aafab404)
